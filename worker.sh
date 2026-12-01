@@ -27,7 +27,7 @@ while true; do
         name=$(printf '%03d' "$n")
     done
     file=$name
-    printf '%s %s\n' "$id" "$count" > "$file"
+    printf '%s %d\n' "$id" "$count" > "$file"
     flock -u 9
 
     sleep 1
